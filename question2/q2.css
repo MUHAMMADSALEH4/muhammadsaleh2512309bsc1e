@@ -1,0 +1,33 @@
+*{
+    padding: 0%;
+    max-width: 0%;
+
+}
+.bar{
+    height: 100vh;
+    width: 100px;
+    background-color: antiquewhite;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: column;
+    bp
+}
+ol:hover{
+    color: blue;
+
+}
+#toggle:checked ~ .bar{
+    display: none;
+}
+#toggle{
+    display: none;
+}
+.open{
+    display: none;
+}
+#toggle:checked ~.open{
+    display: contents;
+}
+#toggle:checked ~ .close{
+    display: none;
+}
